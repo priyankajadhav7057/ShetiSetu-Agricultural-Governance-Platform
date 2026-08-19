@@ -1,0 +1,16 @@
+module.exports.authService = require('./auth.service');
+module.exports.emailService = require('./email.service');
+module.exports.tokenService = require('./token.service');
+module.exports.userService = require('./user.service');
+module.exports.farmerService = require('./farmer.service');
+module.exports.cropSurveyService = require('./cropSurvey.service');
+module.exports.lossReportService = require('./lossReport.service');
+module.exports.notificationService = require('./notification.service');
+module.exports.panchanamaService = require('./panchanama.service');
+module.exports.compensationService = require('./compensation.service');
+module.exports.analyticsService = require('./analytics.service');
+module.exports.uploadService = require('./upload.service');
+module.exports.mlService = require('./ml.service');
+module.exports.documentScannerService = require('./documentScanner.service');
+module.exports.reportGeneratorService = require('./reportGenerator.service');
+module.exports.geoVerificationService = require('./geoVerification.service');
